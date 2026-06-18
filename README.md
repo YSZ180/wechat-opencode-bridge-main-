@@ -1,4 +1,4 @@
-# WeChat ↔ OpenCode Bridge
+# WeChat ↔ OpenCode Bridge（桌面适配版）
 
 将微信与 OpenCode（及任意兼容 HTTP API 的 AI Agent）连接，实现通过微信与 AI 对话。
 
