@@ -1,0 +1,18 @@
+{
+  "mcp": {
+    "wechat": {
+      "type": "local",
+      "command": [
+        "D:\\python\\python.exe",
+        "E:/opencode_mcp/wechat-opencode-bridge-main/wechat-mcp-server.py"
+      ],
+      "enabled": true,
+      "timeout": 300000,
+      "environment": {
+        "GATEWAY_PORT": "4100",
+        "WECHAT_MODEL_ID": "agnes-2.0-flash",
+        "WECHAT_PROVIDER_ID": "agnes"
+      }
+    }
+  }
+}
